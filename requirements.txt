@@ -1,0 +1,6 @@
+tensorflow==2.19.0  # Adjust version based on Python compatibility
+numpy
+matplotlib
+scikit-learn
+pandas
+opencv-python
